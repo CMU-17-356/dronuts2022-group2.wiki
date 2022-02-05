@@ -73,16 +73,17 @@ Order Object
 ```
 {
   "user" : {
-  "username" : "ricksanchez"
-  "password" : "longrandomhash"
-  "previous_orders": []
+    "username" : "ricksanchez"
+    "password" : "longrandomhash"
+    "previous_orders": []
    }, // User
   "price" : 2.03, // Float representation of price
   "doughnuts" : [{
-  "name" : "Chocolate",
-  "price" : 1.99
-  "description" : "A nice big chocolate doughnut."
+    "name" : "Chocolate",
+    "price" : 1.99
+    "description" : "A nice big chocolate doughnut."
    }], // List of ordered doughnuts
   "destination" : "4500 Centre Ave, Pittsburgh, PA 15213"
+  "time" : Integer // Unix timestamp of order
 }
 ```
