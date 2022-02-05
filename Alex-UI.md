@@ -1,0 +1,6 @@
+![Employee - Doughnut orders screen](https://i.imgur.com/w9zWmDn.jpg)
+![Employee - Doughnut quantity screen](https://imgur.com/Y3WHr12.jpg)
+![Employee - login](https://i.imgur.com/kWn6AQn.jpg)
+![Customer - order](https://imgur.com/AHS7xgo.jpg)
+![Customer - checkout](https://i.imgur.com/u2dgCJn.jpg)
+![Customer - login](https://imgur.com/P2jPjaK.jpg)
