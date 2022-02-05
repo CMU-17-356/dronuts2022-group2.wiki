@@ -15,6 +15,7 @@ User Object
   "password" : String, // Hashed password
   "full_name" : String,
   "previous_orders": ?[[Doughnut]]
+  "employee" : Boolean, // Boolean for whether user is an employee
 }
 ```
 
