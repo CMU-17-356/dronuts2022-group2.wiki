@@ -4,8 +4,7 @@ Drone Object
 ```
 {
   "id" : Integer, // Unique drone ID
-  "charge" : Integer, // Remaining charge % [0,100]
-  "destination" : String, // Address of where drone is going
+  "charge" : Float, // Remaining charge % [0,100]
 }
 ```
 
@@ -15,16 +14,25 @@ User Object
   "username" : String, // Unique
   "password" : String, // Hashed password
   "full_name" : String,
-  "previous_orders": ?[[Donut]]
+  "previous_orders": ?[[Doughnut]]
 }
 ```
 
-Donut Object
+Doughnut Object
 ```
 {
-  "name" : String, // Unique donut name
-  "price" : Number, // Float representation of price
-  "description" : String, // Longer description of donut
+  "name" : String, // Unique doughnut name
+  "price" : Float, // Float representation of price
+  "description" : String, // Longer description of doughnut
+}
+```
+Order Object
+```
+{
+  "user" : User, // User
+  "price" : Float, // Float representation of price
+  "doughnuts" : [Doughnut], // List of ordered doughnuts
+  "destination" : String, // Longer description of doughnut
 }
 ```
 
@@ -34,7 +42,6 @@ Drone Object
 {
   "id" : 2, 
   "charge" : 98, 
-  "destination" : "4500 Centre Ave, Pittsburgh, PA 15213"
 }
 ```
 
@@ -43,10 +50,9 @@ User Object
 {
   "username" : "ricksanchez"
   "password" : "longrandomhash"
-  "full_name" : "Richard Sanchez"
   "previous_orders": [
-    [Donut Object 1],
-    [Donut Object 2]
+    [Order Object 1],
+    [Order Object 2]
   ]
 }
 ```
@@ -57,5 +63,12 @@ Donut Object
   "name" : "Chocolate",
   "price" : 1.99
   "description" : "A nice big chocolate donut."
+}
+```
+Order Object
+```
+{
+  "destination" : "4500 Centre Ave, Pittsburgh, PA 15213"
+
 }
 ```
