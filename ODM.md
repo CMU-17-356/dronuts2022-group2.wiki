@@ -14,7 +14,7 @@ User Object
   "username" : String, // Unique
   "password" : String, // Hashed password
   "full_name" : String,
-  "previous_orders": ?[[Doughnut]]
+  "previous_orders": [Doughnut] // List of donuts they've ordered
   "employee" : Boolean, // Boolean for whether user is an employee
 }
 ```
@@ -52,8 +52,12 @@ User Object
   "username" : "ricksanchez"
   "password" : "longrandomhash"
   "previous_orders": [
-    [Order Object 1],
-    [Order Object 2]
+    {
+    "name" : "Chocolate",
+    "price" : 1.99
+    "description" : "A nice big chocolate doughnut."
+    }: 2
+    ,
   ]
 }
 ```
