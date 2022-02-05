@@ -1,7 +1,7 @@
 # User Screens
-![](images/kyle1.JPG)
-![](images/kyle2.JPG)
+![](https://github.com/CMU-17-356/dronuts2022-group2/blob/master/images/kyle1.JPG)
+![](https://github.com/CMU-17-356/dronuts2022-group2/blob/master/images/kyle1.JPG)
 # Employee Screens
-![](images/kyle3.JPG)
-![](images/kyle4.JPG)
-![](images/kyle5.JPG)
+![](https://github.com/CMU-17-356/dronuts2022-group2/blob/master/images/kyle1.JPG)
+![](https://github.com/CMU-17-356/dronuts2022-group2/blob/master/images/kyle1.JPG)
+![](https://github.com/CMU-17-356/dronuts2022-group2/blob/master/images/kyle1.JPG)
