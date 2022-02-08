@@ -1,89 +1,86 @@
 # Specifications
 
-Drone Object
 ```
-{
-  "id" : number, // Unique drone ID
-  "charge" : number, // Remaining charge % [0,100]
-}
-```
-
-User Object
-```
-{
+interface User {
   "username" : String, // Unique
   "password" : String, // Hashed password
-  "full_name" : String,
-  "previous_orders": [Doughnut] // List of donuts they've ordered
-  "employee" : Boolean, // Boolean for whether user is an employee
+  "employee": Boolean, // Boolean for whether user is an employee
 }
-```
+interface Customer extends User {
+  "previous_orders": Doughnut[], // List of donuts they've ordered
+}; 
 
-Doughnut Object
-```
-{
+interface Drone {
+  "id" : Number, // Unique drone ID
+  "charge" : Number, // Remaining charge % [0,100]
+}
+
+interface Doughnut {
   "name" : String, // Unique doughnut name
-  "price" : number, // Float representation of price
+  "price" : number, // Price in donutbucks (or whatever the world uses these days)
   "description" : String, // Longer description of doughnut
 }
-```
-Order Object
-```
-{
+
+interface Address {
+  'street': String,
+  'city': String,
+  'state': String,
+  'zip': String,
+}
+
+interface Order {
   "user" : User, // User
-  "price" : number, // Float representation of price
+  "price" : Number, // Price of all donuts, ±tax.
   "doughnuts" : [Doughnut], // List of ordered doughnuts
-  "destination" : String, // Longer description of doughnut
+  "destination": Address, // Location that the order is being sent to.
 }
 ```
 
 # Example Objects
-Drone Object
-```
-{
-  "id" : 2, 
-  "charge" : 98, 
-}
+
 ```
 
-User Object
-```
-{
-  "username" : "ricksanchez"
-  "password" : "longrandomhash"
+const drone_1 : Drone = {
+  "id" : 1, 
+  "charge" : 98, 
+}
+
+const customer_1 : Customer = {
+  "username" : "ricksanchez",
+  "password": "longrandomhash",
   "previous_orders": [
     {
-    "name" : "Chocolate",
-    "price" : 1.99
-    "description" : "A nice big chocolate doughnut."
-    }: 2
-    ,
-  ]
+      "name": "Chocolate",
+      "price": 1.99,
+      "description": "A nice big chocolate doughnut.",
+    },
+  ],
+    "employee": false,
 }
-```
-Doughnut Object
-```
-{
+
+const employee_1 : User = {
+  "username" : "rocksandcheeze",
+  "password" : "jksdyf576uryxdmmx87q2", 
+  "employee": true,
+}
+
+const doughnut_1 : Doughnut = {
   "name" : "Chocolate",
-  "price" : 1.99
+  "price" : 1.99,
   "description" : "A nice big chocolate doughnut."
 }
-```
-Order Object
-```
-{
-  "user" : {
-    "username" : "ricksanchez"
-    "password" : "longrandomhash"
-    "previous_orders": []
-   }, // User
-  "price" : 2.03, // Float representation of price
-  "doughnuts" : [{
-    "name" : "Chocolate",
-    "price" : 1.99
-    "description" : "A nice big chocolate doughnut."
-   }], // List of ordered doughnuts
-  "destination" : "4500 Centre Ave, Pittsburgh, PA 15213"
-  "time" : Integer // Unix timestamp of order
+
+const location_1: Address = {
+    'street': "1337 Leet Palace",
+    'city': "Hackerplace",
+    'state': "Despair",
+    'zip': "1337",
+}
+
+const order_1: Order = {
+  "user" : customer_1,
+  "price" : 2.08,
+  "doughnuts" : [doughnut_1],
+  "destination": location_1,
 }
 ```
