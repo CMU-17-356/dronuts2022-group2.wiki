@@ -31,7 +31,8 @@ interface Address {
 interface Order {
   "user" : User, // User
   "price" : Number, // Price of all donuts, ±tax.
-  "doughnuts" : [Doughnut], // List of ordered doughnuts
+  "doughnuts" : Doughnut[], // List of ordered doughnuts
+  "quantities" : Number[], // Parallel list to doughnuts: how many times each item is ordered
   "destination": Address, // Location that the order is being sent to.
 }
 ```
@@ -80,6 +81,7 @@ const order_1: Order = {
   "user" : customer_1,
   "price" : 2.08,
   "doughnuts" : [doughnut_1, doughnut_2],
+  "quantities" : [1, 2],
   "destination": location_1,
 }
 ```
