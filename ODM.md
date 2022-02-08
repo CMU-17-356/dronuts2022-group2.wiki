@@ -3,8 +3,8 @@
 Drone Object
 ```
 {
-  "id" : Integer, // Unique drone ID
-  "charge" : Float, // Remaining charge % [0,100]
+  "id" : number, // Unique drone ID
+  "charge" : number, // Remaining charge % [0,100]
 }
 ```
 
@@ -23,7 +23,7 @@ Doughnut Object
 ```
 {
   "name" : String, // Unique doughnut name
-  "price" : Float, // Float representation of price
+  "price" : number, // Float representation of price
   "description" : String, // Longer description of doughnut
 }
 ```
@@ -31,7 +31,7 @@ Order Object
 ```
 {
   "user" : User, // User
-  "price" : Float, // Float representation of price
+  "price" : number, // Float representation of price
   "doughnuts" : [Doughnut], // List of ordered doughnuts
   "destination" : String, // Longer description of doughnut
 }
