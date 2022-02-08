@@ -66,7 +66,7 @@ const employee_1 : User = {
 const doughnut_1 : Doughnut = {
   "name" : "Chocolate",
   "price" : 1.99,
-  "description" : "A nice big chocolate doughnut."
+  "description" : "A nice big chocolate torus."
 }
 
 const location_1: Address = {
@@ -79,7 +79,7 @@ const location_1: Address = {
 const order_1: Order = {
   "user" : customer_1,
   "price" : 2.08,
-  "doughnuts" : [doughnut_1],
+  "doughnuts" : [doughnut_1, doughnut_2],
   "destination": location_1,
 }
 ```
