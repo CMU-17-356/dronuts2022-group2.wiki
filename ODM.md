@@ -39,7 +39,6 @@ interface Order {
 # Example Objects
 
 ```
-
 const drone_1 : Drone = {
   "id" : 1, 
   "charge" : 98, 
